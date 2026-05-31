@@ -1,0 +1,14 @@
+venv/
+.venv/
+
+db1/
+db2/
+
+docs-cal/
+docs-hadith/
+
+.env
+
+__pycache__/
+*.pyc
+.DS_Store
